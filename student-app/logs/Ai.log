@@ -1,0 +1,26 @@
+2026-03-28T09:02:43.395+05:30  INFO 5976 --- [Ai] [main] com.jdbc.StudentAppApplicationTests      : Starting StudentAppApplicationTests using Java 21.0.9 with PID 5976 (started by shaik karimulla in C:\Users\shaik karimulla\Downloads\Student-App-Ai-main\Student-App-Ai-main\student-app)
+2026-03-28T09:02:43.402+05:30  INFO 5976 --- [Ai] [main] com.jdbc.StudentAppApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-03-28T09:02:44.376+05:30  INFO 5976 --- [Ai] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-28T09:02:44.430+05:30  INFO 5976 --- [Ai] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 33 ms. Found 0 JPA repository interfaces.
+2026-03-28T09:02:45.133+05:30  INFO 5976 --- [Ai] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-28T09:02:45.237+05:30  INFO 5976 --- [Ai] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-03-28T09:02:46.260+05:30  INFO 5976 --- [Ai] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-28T09:02:46.314+05:30  INFO 5976 --- [Ai] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-28T09:02:46.990+05:30  INFO 5976 --- [Ai] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@15c1b543
+2026-03-28T09:02:46.994+05:30  INFO 5976 --- [Ai] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-28T09:02:47.171+05:30  INFO 5976 --- [Ai] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/student_db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.6
+	Default catalog/schema: student_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-28T09:02:48.638+05:30  INFO 5976 --- [Ai] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-28T09:02:48.649+05:30  INFO 5976 --- [Ai] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-28T09:02:48.992+05:30  WARN 5976 --- [Ai] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-28T09:02:49.769+05:30  INFO 5976 --- [Ai] [main] com.jdbc.StudentAppApplicationTests      : Started StudentAppApplicationTests in 6.925 seconds (process running for 8.997)
